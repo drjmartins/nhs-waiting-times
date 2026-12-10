@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-11-26T08:52:04.139558Z",
+  "built_at": "2026-12-10T19:35:45.813663Z",
   "months": [
     "2018-04",
     "2018-05",
@@ -103,11 +103,12 @@
     "2026-07",
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
   ],
   "month_range": [
     "2018-04",
-    "2026-10"
+    "2026-11"
   ],
   "source": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/",
   "standard_target": 0.95,
@@ -321,6 +322,9 @@
     },
     "2026-10": {
       "NTV0B": 2399
+    },
+    "2026-11": {
+      "NTV0B": 2237
     }
   },
   "icb_from": "2022-04",
@@ -346,8 +350,8 @@
     ]
   },
   "reconciliation": {
-    "checked": 103,
+    "checked": 104,
     "first": "2018-04",
-    "last": "2026-10"
+    "last": "2026-11"
   }
 }

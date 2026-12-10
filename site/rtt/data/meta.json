@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-11-20T18:05:27.451583Z",
+  "built_at": "2026-12-10T19:32:21.436091Z",
   "months": [
     "2022-04",
     "2022-05",
@@ -54,11 +54,12 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
   ],
   "month_range": [
     "2022-04",
-    "2026-09"
+    "2026-10"
   ],
   "source": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/",
   "standard_target": 0.92,
@@ -95,9 +96,9 @@
     }
   },
   "counts": {
-    "providers": 607,
+    "providers": 610,
     "icbs": 48,
-    "hidden": 71
+    "hidden": 72
   },
   "treatment_functions": [
     {
@@ -217,7 +218,7 @@
     }
   ],
   "tf_reconciliation": {
-    "checked": 27621,
+    "checked": 28182,
     "max_abs_delta": 0
   },
   "reconciliation": {
