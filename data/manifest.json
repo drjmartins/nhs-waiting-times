@@ -79,7 +79,17 @@
       "financial_year": "2026-27",
       "status": "provisional",
       "anchor_text": "August 2026 Monthly Combined CSV Provisional"
+    },
+    "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/2026-27-Apr-Oct-Monthly-Combined-CSV-Provisional.csv": {
+      "financial_year": "2026-27",
+      "status": "provisional",
+      "anchor_text": "2026-27 Apr &#8211; Oct Monthly Combined CSV Provisional (CSV, 32.8MB)"
+    },
+    "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/October-2026-Monthly-Combined-CSV-Provisional.csv": {
+      "financial_year": "2026-27",
+      "status": "provisional",
+      "anchor_text": "October 2026 Monthly Combined CSV Provisional"
     }
   },
-  "last_checked": "2026-11-12T13:12:30.001848Z"
+  "last_checked": "2026-12-18T05:37:02.527853Z"
 }
